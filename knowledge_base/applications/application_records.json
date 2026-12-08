@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "application_id": "APP10245",
+      "course_id": "MBA",
+      "status": "Under Review",
+      "pending_documents": []
+    },
+    {
+      "application_id": "APP10246",
+      "course_id": "BTECH-CS",
+      "status": "Documents Pending",
+      "pending_documents": [
+        "12th Marksheet"
+      ]
+    },
+    {
+      "application_id": "APP10247",
+      "course_id": "BBA",
+      "status": "Approved",
+      "pending_documents": []
+    },
+    {
+      "application_id": "APP10248",
+      "course_id": "MCA",
+      "status": "Rejected",
+      "pending_documents": []
+    },
+    {
+      "application_id": "APP10249",
+      "course_id": "MSC-DS",
+      "status": "Submitted",
+      "pending_documents": []
+    }
+  ],
+  "status_definitions": {
+    "Submitted": "Application has been successfully submitted.",
+    "Under Review": "Application is currently being reviewed.",
+    "Documents Pending": "One or more required documents are missing.",
+    "Approved": "Application has been approved.",
+    "Rejected": "Application has been rejected."
+  }
+}

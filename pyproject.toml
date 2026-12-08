@@ -1,0 +1,40 @@
+[project]
+name = "university-admission-student-support-chatbot-evaluation"
+version = "0.1.0"
+description = "..."
+readme = "README.md"
+authors = [
+    { name = "prasad", email = "" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "langchain>=1.5.2",
+    "langchain-core>=1.9.2",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.8",
+    "langgraph>=1.2.25",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[project.scripts]
+university-admission-student-support-chatbot-evaluation = "university_admission_student_support_chatbot_evaluation:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

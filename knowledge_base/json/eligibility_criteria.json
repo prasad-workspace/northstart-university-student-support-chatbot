@@ -1,0 +1,105 @@
+{
+  "academic_year": "2027-2028",
+  "rules": [
+    {
+      "course_id": "BTECH-CS",
+      "minimum_qualification": "10+2",
+      "accepted_streams": [
+        "Science"
+      ],
+      "minimum_aggregate_percentage": 50,
+      "required_subjects": [
+        "Physics",
+        "Mathematics"
+      ],
+      "entrance_requirement": {
+        "required": true,
+        "accepted_exams": [
+          "University Technical Aptitude Assessment"
+        ]
+      }
+    },
+    {
+      "course_id": "BBA",
+      "minimum_qualification": "10+2",
+      "accepted_streams": [
+        "any"
+      ],
+      "minimum_aggregate_percentage": 45,
+      "required_subjects": [],
+      "entrance_requirement": {
+        "required": false,
+        "accepted_exams": []
+      }
+    },
+    {
+      "course_id": "BCOM",
+      "minimum_qualification": "10+2",
+      "accepted_streams": [
+        "any"
+      ],
+      "minimum_aggregate_percentage": 45,
+      "required_subjects": [],
+      "entrance_requirement": {
+        "required": false,
+        "accepted_exams": []
+      }
+    },
+    {
+      "course_id": "MBA",
+      "minimum_qualification": "bachelor_degree",
+      "accepted_streams": [
+        "any"
+      ],
+      "minimum_aggregate_percentage": 50,
+      "required_subjects": [],
+      "entrance_requirement": {
+        "required": true,
+        "accepted_exams": [
+          "N-CAT",
+          "accepted national entrance examination"
+        ]
+      }
+    },
+    {
+      "course_id": "MCA",
+      "minimum_qualification": "bachelor_degree",
+      "accepted_streams": [
+        "any"
+      ],
+      "minimum_aggregate_percentage": 50,
+      "required_subjects": [
+        "Mathematics at 10+2 or graduation level"
+      ],
+      "entrance_requirement": {
+        "required": false,
+        "accepted_exams": []
+      }
+    },
+    {
+      "course_id": "MSC-DS",
+      "minimum_qualification": "bachelor_degree",
+      "accepted_streams": [
+        "Mathematics",
+        "Statistics",
+        "Computer Science",
+        "related discipline"
+      ],
+      "minimum_aggregate_percentage": 50,
+      "required_subjects": [
+        "Mathematics or Statistics background"
+      ],
+      "entrance_requirement": {
+        "required": false,
+        "accepted_exams": []
+      }
+    }
+  ],
+  "general_rules": [
+    "Minimum percentage is based on aggregate marks.",
+    "Exactly meeting the minimum percentage satisfies the marks criterion.",
+    "Entrance requirements are evaluated separately from academic eligibility.",
+    "Meeting eligibility criteria does not guarantee admission.",
+    "No category-based percentage relaxation is defined in this dataset."
+  ]
+}

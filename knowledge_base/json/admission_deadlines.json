@@ -1,0 +1,23 @@
+{
+  "academic_year": "2027-2028",
+  "common_timeline": {
+    "application_opening": "2027-02-01",
+    "application_deadline": "2027-06-30",
+    "document_verification_deadline": "2027-07-10",
+    "entrance_assessment_completion": "2027-07-15",
+    "admission_confirmation_deadline": "2027-07-25",
+    "academic_session_start": "2027-08-01"
+  },
+  "course_specific_assessments": {
+    "BTECH-CS": "University Technical Aptitude Assessment",
+    "MBA": "N-CAT or accepted national entrance examination",
+    "BBA": "No additional university entrance assessment defined",
+    "BCOM": "No additional university entrance assessment defined",
+    "MCA": "No additional university entrance assessment defined",
+    "MSC-DS": "No additional university entrance assessment defined"
+  },
+  "notes": [
+    "All listed courses use the same application deadline in this dataset.",
+    "The application deadline and entrance assessment completion date are different milestones."
+  ]
+}

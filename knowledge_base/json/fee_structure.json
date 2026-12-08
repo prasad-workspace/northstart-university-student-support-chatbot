@@ -1,0 +1,54 @@
+{
+  "academic_year": "2027-2028",
+  "currency": "INR",
+  "calculation_rule": "total_program_fee = (annual_tuition + annual_exam_fee) * duration_years + one_time_registration_fee",
+  "fees": [
+    {
+      "course_id": "BTECH-CS",
+      "annual_tuition": 150000,
+      "one_time_registration_fee": 10000,
+      "annual_exam_fee": 5000,
+      "duration_years": 4
+    },
+    {
+      "course_id": "BBA",
+      "annual_tuition": 90000,
+      "one_time_registration_fee": 8000,
+      "annual_exam_fee": 4000,
+      "duration_years": 3
+    },
+    {
+      "course_id": "BCOM",
+      "annual_tuition": 60000,
+      "one_time_registration_fee": 8000,
+      "annual_exam_fee": 3000,
+      "duration_years": 3
+    },
+    {
+      "course_id": "MBA",
+      "annual_tuition": 200000,
+      "one_time_registration_fee": 12000,
+      "annual_exam_fee": 6000,
+      "duration_years": 2
+    },
+    {
+      "course_id": "MCA",
+      "annual_tuition": 120000,
+      "one_time_registration_fee": 10000,
+      "annual_exam_fee": 5000,
+      "duration_years": 2
+    },
+    {
+      "course_id": "MSC-DS",
+      "annual_tuition": 140000,
+      "one_time_registration_fee": 10000,
+      "annual_exam_fee": 5000,
+      "duration_years": 2
+    }
+  ],
+  "exclusions": [
+    "Hostel fees",
+    "Transportation fees",
+    "Optional services"
+  ]
+}

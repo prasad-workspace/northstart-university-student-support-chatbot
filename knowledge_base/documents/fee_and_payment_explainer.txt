@@ -1,0 +1,14 @@
+NORTHSTAR UNIVERSITY — FEE AND PAYMENT EXPLAINER
+Fictional reference content for chatbot development and testing.
+
+The course fee records contain annual tuition, a one-time registration fee, annual examination fees, and course duration. The total program fee is calculated as:
+
+Total program fee = (annual tuition + annual examination fee) × duration in years + one-time registration fee.
+
+The registration fee is charged once for the program. Tuition and examination fees are annual values and are multiplied by the course duration for the total-program calculation.
+
+The calculated total does not include hostel, transportation, or optional service charges. The knowledge base does not contain those amounts, so the assistant must not estimate them.
+
+The application fee is INR 1,000 and is non-refundable. Academic fees may be paid in two installments per academic year. Exact installment dates and installment amounts are not specified in the current information sources.
+
+When explaining fees, the assistant should state the academic year and currency when available. It should clearly label annual amounts, one-time amounts, and calculated program totals.

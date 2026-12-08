@@ -1,0 +1,81 @@
+{
+  "academic_year": "2027-2028",
+  "courses": [
+    {
+      "course_id": "BTECH-CS",
+      "name": "B.Tech Computer Science",
+      "level": "undergraduate",
+      "duration_years": 4,
+      "specializations": [
+        "AI & ML",
+        "Cybersecurity",
+        "Cloud Computing"
+      ],
+      "intake": 120,
+      "status": "active"
+    },
+    {
+      "course_id": "BBA",
+      "name": "Bachelor of Business Administration",
+      "level": "undergraduate",
+      "duration_years": 3,
+      "specializations": [
+        "Marketing",
+        "Finance",
+        "Human Resources"
+      ],
+      "intake": 100,
+      "status": "active"
+    },
+    {
+      "course_id": "BCOM",
+      "name": "Bachelor of Commerce",
+      "level": "undergraduate",
+      "duration_years": 3,
+      "specializations": [
+        "Accounting",
+        "Banking & Finance"
+      ],
+      "intake": 100,
+      "status": "active"
+    },
+    {
+      "course_id": "MBA",
+      "name": "Master of Business Administration",
+      "level": "postgraduate",
+      "duration_years": 2,
+      "specializations": [
+        "Finance",
+        "Marketing",
+        "Human Resources",
+        "Business Analytics"
+      ],
+      "intake": 90,
+      "status": "active"
+    },
+    {
+      "course_id": "MCA",
+      "name": "Master of Computer Applications",
+      "level": "postgraduate",
+      "duration_years": 2,
+      "specializations": [
+        "Software Engineering",
+        "Data Engineering"
+      ],
+      "intake": 60,
+      "status": "active"
+    },
+    {
+      "course_id": "MSC-DS",
+      "name": "M.Sc. Data Science",
+      "level": "postgraduate",
+      "duration_years": 2,
+      "specializations": [
+        "Applied Statistics",
+        "Machine Learning"
+      ],
+      "intake": 50,
+      "status": "active"
+    }
+  ]
+}

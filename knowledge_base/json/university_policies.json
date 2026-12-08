@@ -1,0 +1,45 @@
+{
+  "academic_year": "2027-2028",
+  "policies": [
+    {
+      "policy_id": "POL-001",
+      "topic": "application_fee",
+      "rule": "The application fee is INR 1000 and is non-refundable."
+    },
+    {
+      "policy_id": "POL-002",
+      "topic": "application_modification",
+      "rule": "Applicants may modify application details until the application deadline."
+    },
+    {
+      "policy_id": "POL-003",
+      "topic": "application_cancellation",
+      "rule": "Application cancellation is allowed before admission confirmation."
+    },
+    {
+      "policy_id": "POL-004",
+      "topic": "hostel",
+      "rule": "Hostel facilities are available subject to availability. Charges are not specified in this knowledge base."
+    },
+    {
+      "policy_id": "POL-005",
+      "topic": "transportation",
+      "rule": "Transportation is available on selected routes. Charges are not specified in this knowledge base."
+    },
+    {
+      "policy_id": "POL-006",
+      "topic": "scholarship",
+      "rule": "Merit-based scholarships are available. Scholarship amounts and award conditions are not specified in this knowledge base."
+    },
+    {
+      "policy_id": "POL-007",
+      "topic": "fee_installments",
+      "rule": "Academic fees may be paid in two installments per academic year. Exact installment dates are not specified."
+    },
+    {
+      "policy_id": "POL-008",
+      "topic": "admission_confirmation",
+      "rule": "Admission confirmation requires approval and payment of the applicable admission amount."
+    }
+  ]
+}

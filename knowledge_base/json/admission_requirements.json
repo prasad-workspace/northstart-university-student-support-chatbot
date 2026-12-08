@@ -1,0 +1,41 @@
+{
+  "academic_year": "2027-2028",
+  "common_documents": {
+    "undergraduate": [
+      "10th marksheet",
+      "12th marksheet",
+      "Government ID proof",
+      "Passport-size photograph"
+    ],
+    "postgraduate": [
+      "10th marksheet",
+      "12th marksheet",
+      "Graduation marksheet",
+      "Degree certificate",
+      "Government ID proof",
+      "Passport-size photograph"
+    ]
+  },
+  "course_specific_documents": {
+    "BTECH-CS": [
+      "University Technical Aptitude Assessment result"
+    ],
+    "MBA": [
+      "N-CAT or accepted national entrance examination scorecard"
+    ]
+  },
+  "process_steps": [
+    "Select an active course.",
+    "Review the course eligibility criteria.",
+    "Complete the online application.",
+    "Upload the required documents.",
+    "Pay the non-refundable application fee.",
+    "Complete any applicable entrance assessment.",
+    "Wait for document verification and application review.",
+    "Follow the admission confirmation instructions if approved."
+  ],
+  "notes": [
+    "An entrance scorecard is conditional on the course-specific entrance requirement.",
+    "The chatbot must not claim an application is complete unless application data confirms it."
+  ]
+}

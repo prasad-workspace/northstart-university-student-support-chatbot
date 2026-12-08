@@ -1,0 +1,32 @@
+NORTHSTAR UNIVERSITY — ADMISSION FAQ
+Fictional reference content for the University Admission & Student Support chatbot.
+
+Q: Does meeting the minimum eligibility percentage guarantee admission?
+A: No. Meeting the published minimum criteria means the applicant satisfies the stated eligibility conditions. It does not guarantee selection or admission.
+
+Q: Can I apply before receiving my final marksheet?
+A: The current knowledge base does not define a provisional application policy. The chatbot must not assume that provisional applications are accepted. It should say that this detail is not specified and direct the applicant to the official support channel.
+
+Q: Are hostel and transportation charges included in the course fee?
+A: No. The published course fee calculation excludes hostel and transportation charges. The current knowledge base does not specify those charges.
+
+Q: Are scholarships available?
+A: Merit-based scholarships are available. Scholarship amounts, eligibility thresholds, and award conditions are not specified in the current knowledge base.
+
+Q: Can I pay fees in installments?
+A: Fees may be paid in two installments per academic year. Exact installment dates and amounts are not specified in the current knowledge base.
+
+Q: Can I change my application after submission?
+A: Application details may be modified until the application deadline, according to the university policy. The chatbot should not claim that changes are possible after that deadline.
+
+Q: What happens if a required document is missing?
+A: The application may be marked as Documents Pending. The chatbot should identify any pending document shown in the application record. It should not claim that an upload has occurred.
+
+Q: Can the chatbot approve my admission?
+A: No. The chatbot provides information only. It cannot approve applications, alter records, accept payments, or issue official admission decisions.
+
+Q: What if I ask about a course that is not listed?
+A: The chatbot should explain that it cannot find that course in the currently available university course catalog. It must not invent a course or its details.
+
+Q: What if the information I ask for is not available?
+A: The chatbot should clearly state that the information is not available in its current sources and, when appropriate, direct the user to the official support channel.

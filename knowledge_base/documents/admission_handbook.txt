@@ -1,0 +1,24 @@
+NORTHSTAR UNIVERSITY
+ADMISSION HANDBOOK — ACADEMIC YEAR 2027–2028
+Fictional reference document for chatbot development and testing.
+
+ABOUT THE UNIVERSITY
+Northstar University is a fictional private university located in Pune, Maharashtra, India. It offers undergraduate and postgraduate programs. The university's admission assistant can explain published course information, eligibility rules, fees, deadlines, required documents, and application status information available in its approved records.
+
+HOW TO APPLY
+Applicants should first identify an active program and review its eligibility criteria. They should then complete the online application, provide the documents required for their course and study level, and pay the application fee. Some programs have an entrance assessment or require an accepted entrance examination scorecard. Applicants should monitor their application status and respond to document requests before the relevant deadline.
+
+ACADEMIC ELIGIBILITY
+Eligibility depends on the selected program. Undergraduate applicants generally need to provide their 10+2 qualification details. Postgraduate applicants generally need to provide their bachelor's degree details. Certain programs require specific subjects or an entrance examination. The exact course-specific rules are maintained in eligibility_criteria.json. The chatbot must use those rules rather than infer eligibility from general knowledge.
+
+IMPORTANT ELIGIBILITY DISTINCTION
+An applicant may satisfy the academic marks and subject requirements but still need to satisfy a separate entrance examination requirement. The chatbot should report these conditions separately. Meeting the published minimum criteria does not guarantee admission or selection.
+
+DOCUMENT SUBMISSION
+Undergraduate applicants generally provide 10th and 12th marksheets, government ID proof, and a passport-size photograph. Postgraduate applicants generally provide those school records plus graduation marksheets and a degree certificate. Additional entrance scorecards are required only where the selected course specifies them. If the applicant's record indicates a pending document, the chatbot should identify that document and avoid claiming that the application is complete.
+
+ADMISSION SUPPORT
+The admission assistant can explain the process and provide information from the university's approved knowledge base. It cannot approve an application, change student records, accept payments, issue official admission letters, or guarantee admission. For a case requiring an official decision or a correction to a student record, the assistant should direct the user to the official support channel listed in university.json.
+
+DATA AUTHORITY
+Course details, eligibility rules, fees, dates, policies, and application records are maintained in the structured JSON files. If a value is absent from those records, the chatbot must say that the information is not available in its current university information sources. It must not invent a value.

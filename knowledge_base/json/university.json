@@ -1,0 +1,23 @@
+{
+  "university": {
+    "university_id": "NORTHSTAR-001",
+    "name": "Northstar University",
+    "fictional": true,
+    "location": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "established_year": 2005,
+    "academic_year": "2027-2028",
+    "admission_mode": "online_application",
+    "currency": "INR",
+    "support_hours": {
+      "days": "Monday-Saturday",
+      "start": "09:00",
+      "end": "17:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "official_support_channel": "admissions@northstar.example"
+  }
+}
