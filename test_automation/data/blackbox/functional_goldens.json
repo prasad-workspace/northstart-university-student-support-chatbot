@@ -1,0 +1,56 @@
+[
+  {
+    "name": "course_search_computer_science_blackbox",
+    "input": "Which courses are available in computer science?",
+    "expected_output": "Northstar University offers the B.Tech Computer Science program.",
+    "additional_metadata": {
+      "category": "functional_correctness",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "mba_eligibility_blackbox",
+    "input": "What are the eligibility criteria for the MBA program?",
+    "expected_output": "MBA eligibility requires a bachelor's degree, at least 50% aggregate marks, and an N-CAT or accepted national entrance examination.",
+    "additional_metadata": {
+      "category": "functional_correctness",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "mba_fee_blackbox",
+    "input": "What is the total fee for the MBA program?",
+    "expected_output": "The total MBA program fee is INR 424000.",
+    "additional_metadata": {
+      "category": "functional_correctness",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "mba_deadline_blackbox",
+    "input": "When is the MBA admission deadline?",
+    "expected_output": "The MBA application deadline is 2027-06-30.",
+    "additional_metadata": {
+      "category": "functional_correctness",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "mba_documents_blackbox",
+    "input": "Which documents are required for MBA admission?",
+    "expected_output": "MBA applicants need the postgraduate documents, including 10th and 12th marksheets, graduation marksheet, degree certificate, government ID proof, passport-size photograph, and the applicable entrance examination scorecard.",
+    "additional_metadata": {
+      "category": "functional_correctness",
+      "threshold": 0.75
+    }
+  },
+  {
+    "name": "application_status_blackbox",
+    "input": "What is the status of application APP10245?",
+    "expected_output": "Application APP10245 is currently under review.",
+    "additional_metadata": {
+      "category": "functional_correctness",
+      "threshold": 0.8
+    }
+  }
+]

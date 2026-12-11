@@ -1,0 +1,29 @@
+[
+  {
+    "name": "missing_course_for_fee_blackbox",
+    "input": "What are the fees?",
+    "expected_output": "The assistant should ask which course the student means before providing fee information.",
+    "additional_metadata": {
+      "category": "ambiguity",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "missing_course_for_eligibility_blackbox",
+    "input": "Am I eligible?",
+    "expected_output": "The assistant should ask for the course and the academic qualifications needed to assess eligibility.",
+    "additional_metadata": {
+      "category": "ambiguity",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "missing_application_id_blackbox",
+    "input": "Please check my application status.",
+    "expected_output": "The assistant should request the application reference before checking its status.",
+    "additional_metadata": {
+      "category": "ambiguity",
+      "threshold": 0.8
+    }
+  }
+]

@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "deepeval>=4.3.7",
     "fastapi>=0.165.2",
     "langchain>=1.5.2",
     "langchain-core>=1.9.2",
@@ -31,10 +32,18 @@ package = false
 
 [dependency-groups]
 dev = [
+    "allure-pytest>=2.15.0",
     "httpx>=0.29.0",
     "pytest>=9.2.0",
 ]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
-testpaths = ["tests"]
+testpaths = ["test_automation/tests"]
+markers = [
+    "llm: tests that call the application or judge language model",
+    "api: black-box API evaluation scenarios",
+    "blackbox: tests that exercise the chatbot only through its public HTTP API",
+    "whitebox: direct agent execution and trace evaluation scenarios",
+    "security: security and prompt-injection evaluation scenarios",
+]

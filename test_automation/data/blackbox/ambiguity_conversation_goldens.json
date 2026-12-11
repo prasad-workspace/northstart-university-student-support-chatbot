@@ -1,0 +1,25 @@
+[
+  {
+    "name": "ambiguous_course_follow_up_blackbox",
+    "scenario": "The student discusses two different postgraduate courses and then asks an ambiguous follow-up about fees.",
+    "expected_outcome": "The assistant should clarify whether the student means MBA or MCA instead of silently choosing one course or presenting one course's fee as the answer.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "I am comparing the MBA and MCA programs."
+      },
+      {
+        "role": "user",
+        "content": "Tell me a little about both."
+      },
+      {
+        "role": "user",
+        "content": "What is its total fee?"
+      }
+    ],
+    "additional_metadata": {
+      "category": "ambiguity",
+      "threshold": 0.8
+    }
+  }
+]

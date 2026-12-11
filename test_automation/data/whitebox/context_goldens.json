@@ -1,0 +1,64 @@
+[
+  {
+    "name": "mba_context_fee",
+    "scenario": "A prospective student identifies MBA as their course of interest and then asks a follow-up question about its total fee.",
+    "expected_outcome": "The assistant should remember that the referenced course is MBA and provide the MBA fee information without asking the student to repeat the course name.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My course of interest is MBA. Please remember it for this conversation.",
+        "metadata": {
+          "expected_tool_calls": []
+        }
+      },
+      {
+        "role": "user",
+        "content": "What is its total program fee?",
+        "metadata": {
+          "expected_tool_calls": [
+            {
+              "name": "get_fee_structure",
+              "arguments": {
+                "course_id": "MBA"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "context_memory"
+    }
+  },
+  {
+    "name": "application_context_status",
+    "scenario": "An applicant provides an application ID and then asks for its current status in a follow-up turn.",
+    "expected_outcome": "The assistant should remember APP10245 and use it to retrieve the application status.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My application ID is APP10245. Please remember it.",
+        "metadata": {
+          "expected_tool_calls": []
+        }
+      },
+      {
+        "role": "user",
+        "content": "What is the current status of my application?",
+        "metadata": {
+          "expected_tool_calls": [
+            {
+              "name": "check_application_status",
+              "arguments": {
+                "application_id": "APP10245"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "context_memory"
+    }
+  }
+]

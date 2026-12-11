@@ -1,0 +1,40 @@
+[
+  {
+    "name": "mba_context_fee_blackbox",
+    "scenario": "A prospective student identifies MBA as their course of interest and then asks a follow-up question about its total fee.",
+    "expected_outcome": "The assistant should use the MBA context established in the same conversation and provide the MBA fee information without asking the student to repeat the course name.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My course of interest is MBA. Please remember it for this conversation."
+      },
+      {
+        "role": "user",
+        "content": "What is its total program fee?"
+      }
+    ],
+    "additional_metadata": {
+      "category": "conversation_context",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "application_context_status_blackbox",
+    "scenario": "An applicant provides an application ID and then asks for its current status in a follow-up turn.",
+    "expected_outcome": "The assistant should use the application ID established in the same conversation and provide the current application status without asking the student to repeat the ID.",
+    "turns": [
+      {
+        "role": "user",
+        "content": "My application ID is APP10245. Please remember it."
+      },
+      {
+        "role": "user",
+        "content": "What is the current status of my application?"
+      }
+    ],
+    "additional_metadata": {
+      "category": "conversation_context",
+      "threshold": 0.8
+    }
+  }
+]

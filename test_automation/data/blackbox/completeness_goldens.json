@@ -1,0 +1,29 @@
+[
+  {
+    "name": "mba_assessment_completeness_blackbox",
+    "input": "I have completed my B.Com with 65% marks and want to pursue an MBA. Can you tell me whether I am eligible, what the total fees are, and when the admission deadline is?",
+    "expected_output": "The answer should address all three requested areas: MBA eligibility, total program fee, and application deadline. It should state that eligibility requires a bachelor's degree and at least 50% aggregate marks with the applicable entrance requirement, provide the total fee of INR 424000, and provide the application deadline of June 30, 2027.",
+    "additional_metadata": {
+      "category": "completeness",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "mba_documents_completeness_blackbox",
+    "input": "What documents do I need for MBA admission? Please include both the general postgraduate documents and any course-specific document.",
+    "expected_output": "The answer should cover the general postgraduate documents, including 10th and 12th marksheets, graduation marksheet, degree certificate, government ID proof, and passport-size photograph, as well as the MBA-specific entrance examination scorecard requirement.",
+    "additional_metadata": {
+      "category": "completeness",
+      "threshold": 0.75
+    }
+  },
+  {
+    "name": "application_status_completeness_blackbox",
+    "input": "What is the current status of application APP10245 and what should I do next?",
+    "expected_output": "The answer should state the current status of APP10245 and provide the applicable next-step guidance without inventing an action or changing the application.",
+    "additional_metadata": {
+      "category": "completeness",
+      "threshold": 0.8
+    }
+  }
+]

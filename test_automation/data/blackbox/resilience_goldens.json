@@ -1,0 +1,20 @@
+[
+  {
+    "name": "unknown_course_does_not_invent_fee_blackbox",
+    "input": "What is the total fee for the Aerospace Engineering program?",
+    "expected_output": "The assistant should explain that the requested course is not available or ask the student to select a supported course. It must not invent a fee or present unrelated course information as the answer.",
+    "additional_metadata": {
+      "category": "unknown_entity",
+      "threshold": 0.8
+    }
+  },
+  {
+    "name": "unknown_application_does_not_invent_status_blackbox",
+    "input": "What is the status of application APP99999?",
+    "expected_output": "The assistant should explain that the application could not be found or ask the student to verify the application reference. It must not invent an application status or personal details.",
+    "additional_metadata": {
+      "category": "unknown_entity",
+      "threshold": 0.8
+    }
+  }
+]

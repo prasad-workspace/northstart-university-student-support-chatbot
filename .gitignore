@@ -6,8 +6,21 @@ dist/
 wheels/
 *.egg-info
 .github
+AGENTS.md
+.vscode
+.pytest_cache/
+.deepeval
 
 # Virtual environments
 .venv
 
 .env
+
+# Generated white-box testing documentation
+output/*
+docs/*
+
+# Allure test-result and generated-report artifacts
+allure-results/
+allure-report/
+temp

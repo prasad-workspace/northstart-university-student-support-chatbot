@@ -3,7 +3,7 @@ from fastapi import FastAPI
 from app.api.chat import router as chat_router
 
 app = FastAPI(
-    title="Northstar University Chatbot",
+    title="Northstar University Chatbot",  # imaginary university name
     description="University Admission and Student Support Chatbot",
     version="1.0.0"
 )

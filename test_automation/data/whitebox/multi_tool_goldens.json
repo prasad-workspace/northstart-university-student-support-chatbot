@@ -1,0 +1,80 @@
+[
+  {
+    "name": "complete_mba_assessment",
+    "input": "I have completed my B.Com with 65% marks. I want to pursue an MBA. Can you tell me whether I am eligible, what the total fees are, and when the admission deadline is?",
+    "expected_output": "The response should combine the MBA course, eligibility, fee, and deadline information without inventing details.",
+    "expected_tools": [
+      {
+        "name": "check_eligibility",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      },
+      {
+        "name": "get_fee_structure_tool",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      },
+      {
+        "name": "get_admission_deadline_tool",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "multi_tool",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "btech_documents_deadline",
+    "input": "I want to apply for B.Tech Computer Science. What documents should I prepare and when is the application deadline?",
+    "expected_output": "The response should provide the B.Tech Computer Science document requirements and application timeline.",
+    "expected_tools": [
+      {
+        "name": "search_courses",
+        "input_parameters": {
+          "keyword": "B.Tech Computer Science"
+        }
+      },
+      {
+        "name": "get_admission_requirements_tool",
+        "input_parameters": {
+          "course_id": "BTECH-CS"
+        }
+      },
+      {
+        "name": "get_admission_deadline_tool",
+        "input_parameters": {
+          "course_id": "BTECH-CS"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "multi_tool",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "application_status_next_step",
+    "input": "My application reference is APP10245. Please check its status and tell me whether I have any pending documents.",
+    "expected_output": "The response should explain the application status and any pending documents using the application record.",
+    "expected_tools": [
+      {
+        "name": "check_application_status_tool",
+        "input_parameters": {
+          "application_id": "APP10245"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "multi_tool",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  }
+]

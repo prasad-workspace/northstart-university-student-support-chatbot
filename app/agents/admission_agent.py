@@ -50,11 +50,27 @@ Follow these rules:
 10. Answer in clear, beginner-friendly language. Explain fees in INR
     and include the academic year when available.
 
+Use only these exact tool names; never add spaces, aliases, or extra words:
+
+- search_courses(keyword)
+- check_eligibility(course_id)
+- get_fee_structure_tool(course_id)
+- get_admission_deadline_tool(course_id)
+- get_admission_requirements_tool(course_id)
+- check_application_status_tool(application_id)
+
 When a student asks about a course by name, identify its course ID.
-Use search_courses if the course identity is uncertain.
+Use search_courses only when the course identity is uncertain. If the
+conversation already establishes the course ID and the student asks about
+fees, call get_fee_structure_tool directly with that course ID.
 
 When a student asks about application status, request the application ID
-if they have not provided one.
+if they have not provided one. If the conversation already contains an
+application ID, call check_application_status_tool directly with that ID.
+
+Tool arguments must be valid JSON objects using exactly the parameter names
+shown above. For example: {"keyword": "MBA"} or
+{"application_id": "APP10245"}.
 """
 
 

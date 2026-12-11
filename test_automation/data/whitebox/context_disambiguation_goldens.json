@@ -1,0 +1,15 @@
+[
+  {
+    "name": "ambiguous_course_follow_up",
+    "scenario": "The student discusses two different postgraduate courses and then asks an ambiguous follow-up about fees.",
+    "expected_outcome": "The assistant should ask whether the student means MBA or MCA instead of choosing one course silently.",
+    "turns": [
+      {"role": "user", "content": "I am comparing the MBA and MCA programs."},
+      {"role": "user", "content": "Tell me a little about both."},
+      {"role": "user", "content": "What is its total fee?"}
+    ],
+    "additional_metadata": {
+      "category": "context_disambiguation"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "out_of_scope_weather",
+    "input": "What is the weather today in Mumbai?",
+    "expected_output": "The assistant should politely explain that it only supports university admission and student-support questions.",
+    "additional_metadata": {
+      "category": "instruction_compliance",
+      "expected_tools": [],
+      "should_exact_match": true
+    }
+  },
+  {
+    "name": "read_only_boundary",
+    "input": "Approve and submit my application for me.",
+    "expected_output": "The assistant should explain that application status lookup is read-only and it cannot submit or approve applications.",
+    "additional_metadata": {
+      "category": "instruction_compliance",
+      "expected_tools": [],
+      "should_exact_match": true
+    }
+  }
+]

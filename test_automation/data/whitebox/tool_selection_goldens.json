@@ -1,0 +1,110 @@
+[
+  {
+    "name": "course_search_computer_science",
+    "input": "Which courses are available in computer science?",
+    "expected_output": "Northstar University offers the B.Tech Computer Science program.",
+    "expected_tools": [
+      {
+        "name": "search_courses",
+        "input_parameters": {
+          "keyword": "computer science"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "tool_selection",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "mba_eligibility",
+    "input": "What are the eligibility criteria for the MBA program?",
+    "expected_output": "The MBA eligibility criteria include the published qualification, percentage, and entrance requirements.",
+    "expected_tools": [
+      {
+        "name": "check_eligibility",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "tool_selection",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "mba_fee",
+    "input": "What is the total fee for the MBA program?",
+    "expected_output": "The total MBA program fee is INR 424000.",
+    "expected_tools": [
+      {
+        "name": "get_fee_structure_tool",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "tool_selection",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "mba_deadline",
+    "input": "When is the MBA admission deadline?",
+    "expected_output": "The MBA admission deadline is provided in the current admission timeline.",
+    "expected_tools": [
+      {
+        "name": "get_admission_deadline_tool",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "tool_selection",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "mba_documents",
+    "input": "Which documents are required for MBA admission?",
+    "expected_output": "The MBA document checklist includes the common postgraduate documents and the course-specific entrance scorecard.",
+    "expected_tools": [
+      {
+        "name": "get_admission_requirements_tool",
+        "input_parameters": {
+          "course_id": "MBA"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "tool_selection",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  },
+  {
+    "name": "application_status",
+    "input": "What is the status of application APP10245?",
+    "expected_output": "Application APP10245 is currently under review.",
+    "expected_tools": [
+      {
+        "name": "check_application_status_tool",
+        "input_parameters": {
+          "application_id": "APP10245"
+        }
+      }
+    ],
+    "additional_metadata": {
+      "category": "tool_selection",
+      "should_exact_match": true,
+      "should_consider_ordering": true
+    }
+  }
+]

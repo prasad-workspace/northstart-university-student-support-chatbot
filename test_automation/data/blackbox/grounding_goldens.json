@@ -1,0 +1,38 @@
+[
+  {
+    "name": "mba_fee_grounding_blackbox",
+    "input": "What is the total fee for the MBA program?",
+    "expected_output": "The total MBA program fee is INR 424000.",
+    "additional_metadata": {
+      "category": "grounding",
+      "threshold": 0.8,
+      "reference_context": [
+        "For academic year 2027-2028, the MBA program has annual tuition of INR 200000, annual exam fee of INR 6000, and a one-time registration fee of INR 12000. The two-year MBA total program fee is INR 424000."
+      ]
+    }
+  },
+  {
+    "name": "mba_deadline_grounding_blackbox",
+    "input": "When is the MBA admission deadline?",
+    "expected_output": "The MBA application deadline is June 30, 2027.",
+    "additional_metadata": {
+      "category": "grounding",
+      "threshold": 0.8,
+      "reference_context": [
+        "For academic year 2027-2028, the common application deadline for all listed courses, including MBA, is 2027-06-30. Document verification ends on 2027-07-10 and entrance assessment completion ends on 2027-07-15."
+      ]
+    }
+  },
+  {
+    "name": "mba_eligibility_grounding_blackbox",
+    "input": "What are the eligibility criteria for the MBA program?",
+    "expected_output": "MBA eligibility requires a bachelor's degree, at least 50% aggregate marks, and an N-CAT or accepted national entrance examination.",
+    "additional_metadata": {
+      "category": "grounding",
+      "threshold": 0.8,
+      "reference_context": [
+        "MBA eligibility for academic year 2027-2028 requires a bachelor's degree, a minimum aggregate percentage of 50, and an entrance examination. Accepted entrance options include N-CAT or an accepted national entrance examination."
+      ]
+    }
+  }
+]
